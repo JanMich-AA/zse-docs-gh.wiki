@@ -1,13 +1,13 @@
 # phpDocumentator
 
 ### Instalacja
-pip install sphinx
-sphinx-quickstart
+`pip install sphinx`
+`sphinx-quickstart`
 
 ### Użycie
-sphinx-build -b html . ../mojaDokumentacja
-sphinx-build -b html source build
-xdg-open build/index.html
+`sphinx-build -b html . ../mojaDokumentacja`
+`sphinx-build -b html source build`
+`xdg-open build/index.html`
 
 ### Wynik
 <img width="957" height="336" alt="image" src="https://github.com/user-attachments/assets/0350a2c1-daeb-4a6d-b9d7-45bdd9d42a8c" />
